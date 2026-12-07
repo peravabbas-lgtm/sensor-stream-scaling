@@ -7,14 +7,14 @@
 
 ## Implementations
 1. Single-threaded C++ (baseline)
-2. Parallel C++
+2. Parallel C++ (OpemMP)
 3. Vectorized C++ (compiler auto-vectorization; hand-written SIMD only if time allows)
-4. Fortran, with and without parallel
+4. Fortran, single-threaded and parallel
 
 ## Minimum finished project (Spring 2027, Week 8)
 - Simulator + baseline + parallel version, all producing matching results
 - Baseline real-time limit measured
-- parallel measured on 1, 2, 4, 8 cores
+- Parallel measured on 1, 2, 4, 8 cores
 - Graphs + 2–3 page progress report
 
 ## Full project (Week 15)
@@ -33,3 +33,4 @@
 - How much should data layout in memory factor in?
 - Is a university computing cluster available?
 - Recommended real sensor dataset, or are simulated streams enough?
+- Is there a license the code should use?

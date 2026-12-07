@@ -34,3 +34,4 @@
 - Is a university computing cluster available?
 - Recommended real sensor dataset, or are simulated streams enough?
 - Is there a license the code should use?
+- How often should we meet in spring, and what do you want to see at each check-in?

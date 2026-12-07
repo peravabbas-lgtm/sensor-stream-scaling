@@ -7,14 +7,14 @@
 
 ## Implementations
 1. Single-threaded C++ (baseline)
-2. OpenMP C++
+2. Parallel C++
 3. Vectorized C++ (compiler auto-vectorization; hand-written SIMD only if time allows)
-4. Fortran, with and without OpenMP
+4. Fortran, with and without parallel
 
 ## Minimum finished project (Spring 2027, Week 8)
-- Simulator + baseline + OpenMP version, all producing matching results
+- Simulator + baseline + parallel version, all producing matching results
 - Baseline real-time limit measured
-- OpenMP measured on 1, 2, 4, 8 cores
+- parallel measured on 1, 2, 4, 8 cores
 - Graphs + 2–3 page progress report
 
 ## Full project (Week 15)

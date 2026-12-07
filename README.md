@@ -22,7 +22,7 @@ See [docs/scope.md](docs/scope.md) for scope and milestones.
 ## System design
 
 
-![System design](docs/system-design.png)
+![System design](docs/Sensor%20Stream%20Scaling%20-%20System%20Design.png)
 
 
 

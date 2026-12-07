@@ -31,8 +31,8 @@ See [docs/scope.md](docs/scope.md) for scope and milestones.
 |---|---|
 | `sim/` | Sensor simulator |
 | `src/cpp/baseline/` | Single-threaded C++ baseline |
-| `src/cpp/openmp/` | Parallel C++ version (OpenMP) |
-| `src/cpp/simd/` | Vectorized C++ version |
+| `src/cpp/parallel/` | Parallel C++ version (OpenMP) |
+| `src/cpp/vectorized/` | Vectorized C++ version |
 | `src/fortran/` | Fortran versions, single-threaded and parallel |
 | `tests/` | Correctness tests against the baseline |
 | `bench/` | Benchmark scripts |
